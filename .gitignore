@@ -1,0 +1,18 @@
+node_modules/
+dist/
+.tmp-esbuild/
+preview/
+signal-lab.html
+
+# 本地构建产物与中间目录，不进仓库
+.pnpm-store/
+.pdftmp/
+signal-lab-site.zip
+
+# 思维导图是本地画布数据，属于个人笔记
+mindmap.json
+
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
