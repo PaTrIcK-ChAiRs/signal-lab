@@ -2,7 +2,7 @@
 
 一个纯前端的交互式 DSP 学习站。把《信号与系统》《数字信号处理》里看不见的概念，变成可以拧、可以听、可以拖的实验台。
 
-**在线访问**：部署后填这里（GitHub Pages / Cloudflare Pages 地址）
+**在线访问**：<https://patrick-chairs.github.io/signal-lab/>
 
 ## 这是什么
 
