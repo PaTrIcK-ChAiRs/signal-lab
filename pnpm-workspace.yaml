@@ -1,5 +1,6 @@
+packages:
+  - .
 nodeLinker: hoisted
 hoist: true
-storeDir: .pnpm-store/v11
 onlyBuiltDependencies:
   - esbuild
